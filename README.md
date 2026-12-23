@@ -1,6 +1,6 @@
 # unclelin
 
-English | 简体中文
+[English](README.md) / [简体中文](README_CN.md) 
 
 A clean, self-hosted ChatGPT web interface based on the OpenAI API.
 
