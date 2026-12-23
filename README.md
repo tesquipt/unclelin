@@ -12,6 +12,7 @@ This is a maintained deployment of a lightweight ChatGPT frontend.
 I use it for personal and small-team experiments with OpenAI-compatible APIs.
 
 Focus areas:
+
 - Simple deployment
 - Support for custom API endpoints
 - Local-first privacy
@@ -35,3 +36,34 @@ cp .env.example .env
 
 # Run locally
 pnpm dev
+```
+
+Open http://localhost:3000
+
+## Deploy
+
+### Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/tesquipt/unclelin)
+
+### Docker
+
+```bash
+docker-compose up -d
+```
+
+## Environment Variables
+
+| Name                  | Description                       |
+| --------------------- | --------------------------------- |
+| `OPENAI_API_KEY`      | Your API key                      |
+| `OPENAI_API_BASE_URL` | Custom base URL (optional)        |
+| `HTTPS_PROXY`         | Proxy for API requests (optional) |
+
+## Maintainer
+
+Maintained by [@tesquipt](https://github.com/tesquipt).
+
+## License
+
+MIT
